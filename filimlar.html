@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Filimlar</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: rgb(39, 35, 35);
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: white;
+    }
+
+    header {
+      background-color: rgb(19, 19, 19);
+      border-radius: 10px;
+      padding: 15px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    header form {
+      flex: 1;
+      min-width: 180px;
+    }
+
+    input[type="search"] {
+      width: 30%;
+      padding: 10px 14px;
+      border-radius: 15px;
+      border: none;
+      font-size: 16px;
+      outline: none;
+    }
+
+    input[type="search"]:focus {
+      border: 2px solid aqua;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      padding: 0;
+      margin: 0;
+    }
+
+    nav ul li {
+      background: rgb(25, 25, 25);
+      padding: 8px 14px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    nav ul li:hover {
+      background: aqua;
+    }
+
+    nav ul li:hover a {
+      color: black;
+    }
+
+    a {
+      text-decoration: none;
+      color: aqua;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 30px;
+    }
+
+    main div {
+      background-color: #1f1f1f;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      color: white;
+      border: 2px solid aqua;
+      cursor: pointer;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+
+    main div:hover {
+      transform: scale(1.05);
+      border: 3px solid blue;
+      box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+    }
+
+    main div img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    main div h3 {
+      font-size: 18px;
+      margin-top: 10px;
+      color: aqua;
+    }
+
+    main div p {
+      font-size: 14px;
+      color: #ccc;
+    }
+
+    footer {
+      text-align: center;
+      color: aqua;
+      padding: 20px 0;
+      background: rgb(19, 19, 19);
+      border-radius: 10px;
+      margin: 20px;
+    }
+
+    /* 📱 Responsiv qoidalar */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      a {
+        font-size: 16px;
+      }
+
+      main {
+        padding: 15px;
+        gap: 15px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      input[type="search"] {
+        font-size: 14px;
+        padding: 8px 10px;
+        width: 100%;
+      }
+
+      nav ul li {
+        padding: 6px 10px;
+      }
+
+      a {
+        font-size: 15px;
+      }
+
+      main div {
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <form>
+      <input type="search" id="searchInput" placeholder="Qidiruv..." />
+    </form>
+
+    <nav>
+      <ul>
+        <li><a href="./index.html">Bosh Sahifa</a></li>
+        <li><a href="./filimlar.html">Filimlar</a></li>
+        <li><a href="./kirish.html">Tizimga kiring</a></li>
+        <li><a href="./ro'yhatdano'tish.html">Ro'yhatdan o'ting</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- JS orqali filmlar shu yerga joylanadi -->
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Movie Site. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
